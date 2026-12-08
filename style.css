@@ -1,0 +1,62 @@
+body {
+    background-color: beige;
+    color: cornflowerblue;
+    font-family: Arial;
+    font: size 18px;
+    line-height: 1.5;
+    text-align: right;
+    direction: rtl;
+    margin: 0;
+    padding: 20px;;
+}
+
+h1{
+    background-color: antiquewhite;
+   color: black;
+    text-align: center;
+    padding: 20px;
+    font: size 32px;
+
+}
+
+h2{
+   background-color: beige;
+   color: darkred;
+    padding: 12px;
+    margin-top:25;
+    font: size 26px;
+}
+
+
+h3{
+   color: blueviolet;
+    font: size 22px;
+}
+
+p{
+    font: size 18px;
+}
+image{
+    max: width 100px;
+    height:auto;
+}
+
+table{
+    width: 100px;
+    border-collapse: collapse;
+    background-color: blanchedalmond;
+    margin: 20px;
+
+}
+
+th{
+    background-color: beige;
+    color: brown;
+    padding: 12px;
+}
+
+td{
+    background-color: bisque;
+    padding: 10px;
+    text-align: center;
+}
